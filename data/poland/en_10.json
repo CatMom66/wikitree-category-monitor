@@ -221,7 +221,7 @@
   },
   "Łysakowo,_Ciechanów,_Masovian,_Poland": {
     "editor": "Sonczalla-1",
-    "touched": "20251113"
+    "touched": "20261230"
   },
   "Malużyn,_Ciechanów,_Masovian,_Poland": {
     "editor": "Sonczalla-1",
@@ -258,6 +258,10 @@
   "Nasierowo_Górne,_Ciechanów,_Masovian,_Poland": {
     "editor": "Sonczalla-1",
     "touched": "20251113"
+  },
+  "Niechodzin,_Ciechanów,_Masovian,_Poland": {
+    "editor": "Sonczalla-1",
+    "touched": "20261230"
   },
   "Niesłuchy,_Ciechanów,_Masovian,_Poland": {
     "editor": "Kobus-79",
@@ -350,6 +354,10 @@
   "Sońsk,_Ciechanów,_Masovian,_Poland": {
     "editor": "Sonczalla-1",
     "touched": "20251113"
+  },
+  "Spądoszyn,_Ciechanów,_Masovian,_Poland": {
+    "editor": "Sonczalla-1",
+    "touched": "20261230"
   },
   "Stryjewo_Wielkie,_Ciechanów,_Masovian,_Poland": {
     "editor": "Sonczalla-1",
@@ -1851,6 +1859,14 @@
     "editor": "Sonczalla-1",
     "touched": "20251107"
   },
+  "Cmentarz_Parafii_Matki_Boskiej_Zwycięskiej_w_Rembertowie,_Warszawa,_Mazowieckie": {
+    "editor": "Walmsley-632",
+    "touched": "20260320"
+  },
+  "Cmentarz_parafii_św._Jana_Chrzciciela,_Czerwonka,_Mazowieckie": {
+    "editor": "Sonczalla-1",
+    "touched": "20250926"
+  },
   "Cmentarz_Pomnik,_Wawrze,_Mazowieckie": {
     "editor": "Sonczalla-1",
     "touched": "20260314"
@@ -2254,6 +2270,10 @@
   "Radzanów,_Mława,_Masovia,_Poland": {
     "editor": "Sonczalla-1",
     "touched": "20251113"
+  },
+  "Ratowo,_Mława,_Masovian,_Poland": {
+    "editor": "Sonczalla-1",
+    "touched": "20261230"
   },
   "Rochnia,_Mława,_Masovia,_Poland": {
     "editor": "Sonczalla-1",
